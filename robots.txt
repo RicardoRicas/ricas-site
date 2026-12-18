@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ricas.com.br/sitemap.xml
